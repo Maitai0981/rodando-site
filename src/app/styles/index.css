@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+  }
+
+  body {
+    @apply m-0 min-h-screen font-sans bg-radial-soft;
+  }
+
+  * {
+    @apply border-slate-200 dark:border-slate-800;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply tracking-tight text-brand-900 dark:text-slate-50;
+  }
+
+  p {
+    @apply text-slate-600 dark:text-slate-300;
+  }
+}
+
+.hero-bg {
+  background-image:
+    linear-gradient(105deg, rgba(11, 31, 58, 0.92) 20%, rgba(11, 31, 58, 0.68) 55%, rgba(11, 31, 58, 0.44) 100%),
+    url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1900&q=80');
+  background-position: center;
+  background-size: cover;
+}
+
+.section-anchor {
+  scroll-margin-top: 6rem;
+}
